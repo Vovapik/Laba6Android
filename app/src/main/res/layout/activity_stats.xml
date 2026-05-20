@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="СТАТИСТИКА"
+        android:textColor="#FFFF00"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="50dp"/>
+
+    <TextView
+        android:id="@+id/tvStatsBestScore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Найкращий рахунок: 0"
+        android:textColor="#FFFFFF"
+        android:textSize="30sp"
+        android:layout_marginBottom="50dp"/>
+
+    <Button
+        android:id="@+id/btnBackFromStats"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#336699"
+        android:text="НАЗАД"
+        android:textColor="#FFFFFF" />
+</LinearLayout>
